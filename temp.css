@@ -1,0 +1,432 @@
+body {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+    background-color: #fff;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+/* =========================
+   Navigation Styles
+   ========================= */
+nav {
+    height: 100px;
+    background-color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    border-bottom: dotted 3px rgb(191, 181, 168);
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+nav img {
+    height: 60px;
+}
+
+ul.na1 {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    list-style: none;
+    font-size: 15px;
+    text-transform: capitalize;
+}
+
+ul.na1 li a {
+    text-decoration: none;
+    color: #222;
+    transition: color 0.2s;
+}
+
+ul.na1 li a:hover {
+    color: #bfb5a8;
+}
+
+#ii1 {
+    display: none;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+/* =========================
+   Hero & Product Cards
+   ========================= */
+.hero-section {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    grid-template-rows: repeat(2, 1fr);
+    gap: 30px;
+    padding: 50px 20px;
+    border-bottom: dotted 3px rgb(191, 181, 168);
+}
+
+.p1 {
+    background-image: url(https://templatemo.com/templates/templatemo_571_hexashop/assets/images/left-banner-image.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    grid-row: 1 / span 2;
+    display: flex;
+    align-items: flex-end;
+    justify-content: flex-start;
+    padding: 40px;
+    color: #fff;
+}
+
+.p1 h1 {
+    font-size: 50px;
+    margin-bottom: 10px;
+}
+
+.p1 p {
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+.p1 button {
+    border: solid 1px #fff;
+    background-color: transparent;
+    color: #fff;
+    padding: 15px 20px;
+    cursor: pointer;
+    font-size: 16px;
+    margin-top: 10px;
+    transition: background 0.2s, color 0.2s;
+}
+
+.p1 button:hover {
+    background: #fff;
+    color: #222;
+}
+
+/* Product Card Styles */
+.product-card {
+    position: relative;
+    background-size: cover;
+    background-position: center;
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    min-height: 300px;
+    border-radius: 10px;
+    overflow: hidden;
+    margin-bottom: 10px;
+}
+
+.p2 { background-image: url(https://templatemo.com/templates/templatemo_571_hexashop/assets/images/baner-right-image-01.jpg);}
+.p3 { background-image: url(https://templatemo.com/templates/templatemo_571_hexashop/assets/images/baner-right-image-02.jpg);}
+.p4 { background-image: url(https://templatemo.com/templates/templatemo_571_hexashop/assets/images/baner-right-image-03.jpg);}
+.p5 { background-image: url(https://templatemo.com/templates/templatemo_571_hexashop/assets/images/baner-right-image-04.jpg);}
+
+.product-card .tex2 {
+    padding: 20px;
+    background: rgba(0,0,0,0.3);
+}
+
+.product-card button {
+    border: solid 1px #fff;
+    background-color: transparent;
+    color: #fff;
+    padding: 10px 18px;
+    margin-top: 10px;
+    cursor: pointer;
+    font-size: 15px;
+    transition: background 0.2s, color 0.2s;
+}
+
+.product-card button:hover {
+    background: #fff;
+    color: #222;
+}
+
+/* Hover effect for product overlay */
+.pp1, .pp2, .pp3, .pp4 {
+    transition: 0.5s ease;
+    opacity: 0;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 90%;
+    background: rgba(31, 30, 30, 0.9);
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.p2:hover .pp1,
+.p3:hover .pp2,
+.p4:hover .pp3,
+.p5:hover .pp4 {
+    opacity: 1;
+}
+
+/* =========================
+   Product Showcase Styles
+   ========================= */
+article {
+    border-bottom: dotted 3px rgb(191, 181, 168);
+    padding: 60px 10vw;
+    background: #fff;
+}
+
+.arr3 {
+    margin-bottom: 30px;
+}
+
+.ar1, .ar2, .ar3 {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.ar1 div, .ar2 div, .ar3 div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: #faf9f7;
+    border-radius: 10px;
+    padding: 30px 10px;
+    width: 250px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+    margin-bottom: 20px;
+}
+
+article img {
+    height: 180px;
+    width: 180px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+
+.stars {
+    color: #f5c518;
+    font-size: 14px;
+    margin-left: 8px;
+}
+
+article h2 {
+    font-size: 35px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+article h3 {
+    font-size: 22px;
+    text-transform: capitalize;
+    margin: 10px 0 5px 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+article p {
+    font-size: 18px;
+    color: #333;
+    margin: 0;
+}
+
+span {
+    color: rgb(148, 137, 137);
+    font-style: italic;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+/* =========================
+   Explore Section
+   ========================= */
+.m1 {
+    padding: 60px 10vw;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+    border-bottom: dotted 3px rgb(191, 181, 168);
+    background: #f7f6f3;
+}
+
+.mm {
+    flex: 2;
+    font-size: 18px;
+}
+
+.mm h1 {
+    margin-bottom: 32px;
+}
+
+.mm p {
+    margin-bottom: 32px;
+    font-size: 20px;
+    line-height: 1.4;
+    color: rgb(100, 96, 96);
+}
+
+#ss {
+    font-size: 20px;
+    color: black;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+#ss i {
+    font-size: 24px;
+}
+
+.hh {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    flex: 1;
+}
+
+.g1 {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+    background-color: rgba(226, 218, 218, 0.893);
+    width: 150px;
+    height: 150px;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+
+.G2, .G3 {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.G2 img, .G3 img {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+/* =========================
+   Social Media Section
+   ========================= */
+.m2 {
+    width: 100%;
+    padding: 60px 10vw;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    background: #fff;
+}
+
+.social-gallery {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+}
+
+.social-gallery img {
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+/* =========================
+   Footer Styles
+   ========================= */
+footer {
+    background: #222;
+    color: #fff;
+    padding: 30px 0;
+    text-align: center;
+}
+
+.footer-content {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.footer-links {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 0;
+    margin: 10px 0 0 0;
+}
+
+.footer-links li a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 15px;
+    transition: color 0.2s;
+}
+
+.footer-links li a:hover {
+    color: #bfb5a8;
+}
+
+/* =========================
+   Responsive Design
+   ========================= */
+@media (max-width: 1100px) {
+    .hero-section {
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: repeat(3, 1fr);
+    }
+    .p1 {
+        grid-row: 1 / span 3;
+    }
+}
+
+@media (max-width: 900px) {
+    .hero-section {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        padding: 30px 5vw;
+    }
+    .m1, .m2, article {
+        padding: 40px 5vw;
+    }
+    .ar1, .ar2, .ar3 {
+        flex-direction: column;
+        align-items: center;
+    }
+    .hh {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 700px) {
+    ul.na1 {
+        display: none;
+    }
+    #ii1 {
+        display: block;
+    }
+    nav {
+        justify-content: space-between;
+        padding: 0 10px;
+    }
+    .footer-links {
+        flex-direction: column;
+        gap: 10px;
+    }
+    .hero-section, .m1, .m2, article {
+        padding: 20px 2vw;
+    }
+    .ar1 div, .ar2 div, .ar3 div {
+        width: 90vw;
+        padding: 20px 0;
+    }
+    .social-gallery img {
+        width: 90px;
+        height: 90px;
+    }
+}
+
+/* =========================
+   Utility Classes
+   ========================= */
+/* Add more utility classes as needed */
+
